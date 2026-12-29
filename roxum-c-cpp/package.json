@@ -1,0 +1,18 @@
+{
+  "name": "roxum-c-cpp",
+  "version": "0.1.0",
+  "publisher": "your-name",
+  "displayName": "roxum-c-cpp",
+  "main": "dist/extension.js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json --noEmit && roxum-dev build --project .",
+    "dev": "roxum-dev --project ."
+  },
+  "devDependencies": {
+    "@roxum/extension-sdk": "^0.1.3",
+    "typescript": "^5.6.0"
+  }
+}
