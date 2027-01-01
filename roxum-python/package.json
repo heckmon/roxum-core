@@ -1,6 +1,6 @@
 {
   "name": "roxum-python",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Add LSP support for the python language\nInstalls Astral's ty LSP server",
   "publisher": "your-name",
   "displayName": "roxum-python",

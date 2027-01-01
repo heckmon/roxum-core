@@ -9,7 +9,7 @@ export function activate(context: { subscriptions: { dispose(): void }[] }) {
       "cxx", "hxx",
       "m", "mm"
     ],
-    install: "command -v ccls >/dev/null 2>&1 || apk add ccls musl-dev",
+    install: "command -v ccls >/dev/null 2>&1 || apk add ccls musl-dev build-base linux-headers",
     command: "ccls",
     args: [],
     uninstall: "apk del ccls"

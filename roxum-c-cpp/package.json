@@ -1,6 +1,6 @@
 {
   "name": "roxum-c-cpp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Add LSP support to C, C++ and Objective C\nThe CCLS LSP server will be installed.",
   "publisher": "your-name",
   "displayName": "roxum-c-cpp",
